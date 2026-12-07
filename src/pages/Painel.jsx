@@ -394,7 +394,7 @@ export default function Painel({ unidadeId, aoSair }) {
               {profissionais.map((p) => (
                 <div key={p.id} className="flex justify-between py-3">
                   <span>{p.nome}</span>
-                  <span className="text-slate-500">{p.especialidade}</span>
+                  <span className="text-slate-500">{p.especializacao}</span>
                 </div>
               ))}
             </div>
